@@ -1,4 +1,4 @@
-🍔 Foodie – Customer App
+🍔 Foodie – Customer Zomato App
 📖 Project Overview
 
 The Customer App is designed for end-users to browse restaurants, add food items to cart, and place orders. Customers can also track their orders in real-time as the status changes from New → Preparing → Ready → Out for Delivery → Delivered.
@@ -33,7 +33,6 @@ cd foodie-customer
 Install dependencies
 
 flutter pub get
-
 
 Run the app
 
